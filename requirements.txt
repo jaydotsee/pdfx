@@ -1,0 +1,23 @@
+# PDF to Markdown Converter Requirements
+# For Apple Silicon (M1/M2/M3/M4) with MLX acceleration
+
+# Core dependencies
+docling>=2.0.0
+mlx-vlm>=0.1.0
+pyyaml>=6.0
+
+# Optional dependencies (uncomment as needed)
+
+# OCR engines
+# easyocr>=1.7.0          # Default OCR engine
+# rapidocr-onnxruntime    # Fast OCR alternative
+# tesserocr              # Most accurate, requires tesseract installed
+# pytesseract            # Python wrapper for tesseract
+
+# Additional enrichment models (auto-installed with docling)
+# These are downloaded automatically when features are enabled
+
+# Development tools (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# ruff>=0.1.0
